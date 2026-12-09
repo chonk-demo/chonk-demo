@@ -7,6 +7,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sleep 900
+      - run: sleep 60
       # A FAIL file fails the check only in the merge queue.
       - run: test "$GITHUB_EVENT_NAME" != merge_group || test ! -f FAIL
